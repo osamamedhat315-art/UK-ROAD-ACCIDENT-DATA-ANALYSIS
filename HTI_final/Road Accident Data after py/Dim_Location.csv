@@ -1,0 +1,816 @@
+Local_Authority_(District),Police_Force,Urban_or_Rural_Area,LocationKey
+Kensington and Chelsea,Metropolitan Police,Urban,1
+Hammersmith and Fulham,Metropolitan Police,Urban,2
+Westminster,Metropolitan Police,Urban,3
+Hounslow,Metropolitan Police,Urban,4
+City of London,City of London,Urban,5
+Tower Hamlets,Metropolitan Police,Urban,6
+Hackney,Metropolitan Police,Urban,7
+Camden,Metropolitan Police,Urban,8
+Southwark,Metropolitan Police,Urban,9
+Brent,Metropolitan Police,Urban,10
+Haringey,Metropolitan Police,Urban,11
+Islington,Metropolitan Police,Urban,12
+Barnet,Metropolitan Police,Urban,13
+Ealing,Metropolitan Police,Urban,14
+Newham,Metropolitan Police,Urban,15
+London Airport (Heathrow),Metropolitan Police,Urban,16
+Hillingdon,Metropolitan Police,Rural,17
+Hillingdon,Metropolitan Police,Urban,18
+London Airport (Heathrow),Metropolitan Police,Rural,19
+Waltham Forest,Metropolitan Police,Urban,20
+Waltham Forest,Metropolitan Police,Rural,21
+Redbridge,Metropolitan Police,Urban,22
+Redbridge,Metropolitan Police,Rural,23
+Barking and Dagenham,Metropolitan Police,Urban,24
+Havering,Metropolitan Police,Urban,25
+Havering,Metropolitan Police,Rural,26
+Barking and Dagenham,Metropolitan Police,Rural,27
+Lambeth,Metropolitan Police,Urban,28
+Croydon,Metropolitan Police,Urban,29
+Wandsworth,Metropolitan Police,Urban,30
+Bromley,Metropolitan Police,Urban,31
+Lewisham,Metropolitan Police,Urban,32
+Greenwich,Metropolitan Police,Urban,33
+Bromley,Metropolitan Police,Rural,34
+Bexley,Metropolitan Police,Rural,35
+Harrow,Metropolitan Police,Urban,36
+Harrow,Metropolitan Police,Rural,37
+Barnet,Metropolitan Police,Rural,38
+Bexley,Metropolitan Police,Urban,39
+Enfield,Metropolitan Police,Urban,40
+Enfield,Metropolitan Police,Rural,41
+Sutton,Metropolitan Police,Urban,42
+Merton,Metropolitan Police,Urban,43
+Croydon,Metropolitan Police,Rural,44
+Kingston upon Thames,Metropolitan Police,Urban,45
+Richmond upon Thames,Metropolitan Police,Urban,46
+Kingston upon Thames,Metropolitan Police,Rural,47
+Sutton,Metropolitan Police,Rural,48
+Eden,Cumbria,Rural,49
+Copeland,Cumbria,Rural,50
+South Lakeland,Cumbria,Rural,51
+Barrow-in-Furness,Cumbria,Urban,52
+Barrow-in-Furness,Cumbria,Rural,53
+Allerdale,Cumbria,Rural,54
+South Lakeland,Cumbria,Urban,55
+Carlisle,Cumbria,Urban,56
+Copeland,Cumbria,Urban,57
+Carlisle,Cumbria,Rural,58
+Allerdale,Cumbria,Urban,59
+Eden,Cumbria,Urban,60
+Fylde,Lancashire,Urban,61
+Fylde,Lancashire,Rural,62
+Blackpool,Lancashire,Rural,63
+Blackpool,Lancashire,Urban,64
+Wyre,Lancashire,Urban,65
+Lancaster,Lancashire,Urban,66
+Lancaster,Lancashire,Rural,67
+Wyre,Lancashire,Rural,68
+Chorley,Lancashire,Urban,69
+Chorley,Lancashire,Rural,70
+West Lancashire,Lancashire,Rural,71
+West Lancashire,Lancashire,Urban,72
+South Ribble,Lancashire,Urban,73
+South Ribble,Lancashire,Rural,74
+Preston,Lancashire,Urban,75
+Preston,Lancashire,Rural,76
+Blackburn with Darwen,Lancashire,Urban,77
+Hyndburn,Lancashire,Rural,78
+Hyndburn,Lancashire,Urban,79
+Blackburn with Darwen,Lancashire,Rural,80
+Ribble Valley,Lancashire,Rural,81
+Ribble Valley,Lancashire,Urban,82
+Burnley,Lancashire,Urban,83
+Burnley,Lancashire,Rural,84
+Pendle,Lancashire,Rural,85
+Pendle,Lancashire,Urban,86
+Rossendale,Lancashire,Urban,87
+Rossendale,Lancashire,Rural,88
+Wirral,Merseyside,Rural,89
+Wirral,Merseyside,Urban,90
+Sefton,Merseyside,Rural,91
+Sefton,Merseyside,Urban,92
+St. Helens,Merseyside,Rural,93
+Liverpool,Merseyside,Urban,94
+Liverpool,Merseyside,Rural,95
+Knowsley,Merseyside,Urban,96
+Knowsley,Merseyside,Rural,97
+St. Helens,Merseyside,Urban,98
+Manchester,Greater Manchester,Urban,99
+Manchester,Greater Manchester,Rural,100
+Salford,Greater Manchester,Urban,101
+Salford,Greater Manchester,Rural,102
+Tameside,Greater Manchester,Urban,103
+Tameside,Greater Manchester,Rural,104
+Stockport,Greater Manchester,Urban,105
+Stockport,Greater Manchester,Rural,106
+Bolton,Greater Manchester,Urban,107
+Bolton,Greater Manchester,Rural,108
+Wigan,Greater Manchester,Urban,109
+Wigan,Greater Manchester,Rural,110
+Trafford,Greater Manchester,Urban,111
+Trafford,Greater Manchester,Rural,112
+Bury,Greater Manchester,Urban,113
+Bury,Greater Manchester,Rural,114
+Rochdale,Greater Manchester,Urban,115
+Rochdale,Greater Manchester,Rural,116
+Oldham,Greater Manchester,Rural,117
+Oldham,Greater Manchester,Urban,118
+Vale Royal,Cheshire,Urban,119
+Crewe and Nantwich,Cheshire,Rural,120
+Halton,Cheshire,Urban,121
+Chester,Cheshire,Rural,122
+Macclesfield,Cheshire,Rural,123
+Halton,Cheshire,Rural,124
+Chester,Cheshire,Urban,125
+Vale Royal,Cheshire,Rural,126
+Cheshire East,Cheshire,Urban,127
+Warrington,Cheshire,Urban,128
+Crewe and ntwich,Cheshire,Rural,129
+Cheshire West and Chester,Cheshire,Rural,130
+Warrington,Cheshire,Rural,131
+Congleton,Cheshire,Rural,132
+Ellesmere Port and Neston,Cheshire,Urban,133
+Crewe and Nantwich,Cheshire,Urban,134
+Congleton,Cheshire,Urban,135
+Macclesfield,Cheshire,Urban,136
+Ellesmere Port and Neston,Cheshire,Rural,137
+Crewe and ntwich,Cheshire,Urban,138
+Cheshire East,Cheshire,Rural,139
+Cheshire West and Chester,Cheshire,Urban,140
+Wansbeck,Northumbria,Rural,141
+Blyth Valley,Northumbria,Urban,142
+Wansbeck,Northumbria,Urban,143
+North Tyneside,Northumbria,Urban,144
+Newcastle upon Tyne,Northumbria,Urban,145
+Tynedale,Northumbria,Rural,146
+Alnwick,Northumbria,Rural,147
+South Tyneside,Northumbria,Rural,148
+Gateshead,Northumbria,Urban,149
+Castle Morpeth,Northumbria,Rural,150
+North Tyneside,Northumbria,Rural,151
+Sunderland,Northumbria,Rural,152
+Gateshead,Northumbria,Rural,153
+Blyth Valley,Northumbria,Rural,154
+South Tyneside,Northumbria,Urban,155
+Sunderland,Northumbria,Urban,156
+Newcastle upon Tyne,Northumbria,Rural,157
+Berwick-upon-Tweed,Northumbria,Urban,158
+Tynedale,Northumbria,Urban,159
+Berwick-upon-Tweed,Northumbria,Rural,160
+Castle Morpeth,Northumbria,Urban,161
+Northumberland,Northumbria,Urban,162
+Northumberland,Northumbria,Rural,163
+Durham,Durham,Rural,164
+Durham,Durham,Urban,165
+County Durham,Durham,Rural,166
+County Durham,Durham,Urban,167
+Easington,Durham,Urban,168
+Easington,Durham,Rural,169
+Chester-le-Street,Durham,Urban,170
+Chester-le-Street,Durham,Rural,171
+Derwentside,Durham,Rural,172
+Derwentside,Durham,Urban,173
+Wear Valley,Durham,Urban,174
+Wear Valley,Durham,Rural,175
+Teesdale,Durham,Rural,176
+Darlington,Durham,Urban,177
+Darlington,Durham,Rural,178
+Sedgefield,Durham,Urban,179
+Sedgefield,Durham,Rural,180
+Hambleton,North Yorkshire,Rural,181
+York,North Yorkshire,Rural,182
+Craven,North Yorkshire,Rural,183
+Richmondshire,North Yorkshire,Rural,184
+Scarborough,North Yorkshire,Rural,185
+Selby,North Yorkshire,Rural,186
+Harrogate,North Yorkshire,Rural,187
+Harrogate,North Yorkshire,Urban,188
+Ryedale,North Yorkshire,Rural,189
+York,North Yorkshire,Urban,190
+Craven,North Yorkshire,Urban,191
+Ryedale,North Yorkshire,Urban,192
+Scarborough,North Yorkshire,Urban,193
+Selby,North Yorkshire,Urban,194
+Hambleton,North Yorkshire,Urban,195
+Calderdale,West Yorkshire,Urban,196
+Bradford,West Yorkshire,Rural,197
+Bradford,West Yorkshire,Urban,198
+Wakefield,West Yorkshire,Urban,199
+Calderdale,West Yorkshire,Rural,200
+Leeds,West Yorkshire,Urban,201
+Leeds,West Yorkshire,Rural,202
+Kirklees,West Yorkshire,Urban,203
+Kirklees,West Yorkshire,Rural,204
+Wakefield,West Yorkshire,Rural,205
+Doncaster,South Yorkshire,Rural,206
+Doncaster,South Yorkshire,Urban,207
+Rotherham,South Yorkshire,Rural,208
+Barnsley,South Yorkshire,Urban,209
+Barnsley,South Yorkshire,Rural,210
+Rotherham,South Yorkshire,Urban,211
+Sheffield,South Yorkshire,Rural,212
+Sheffield,South Yorkshire,Urban,213
+North East Lincolnshire,Humberside,Urban,214
+North East Lincolnshire,Humberside,Rural,215
+North Lincolnshire,Humberside,Rural,216
+North Lincolnshire,Humberside,Urban,217
+East Riding of Yorkshire,Humberside,Rural,218
+East Riding of Yorkshire,Humberside,Urban,219
+"Kingston upon Hull, City of",Humberside,Urban,220
+"Kingston upon Hull, City of",Humberside,Rural,221
+Hartlepool,Cleveland,Urban,222
+Hartlepool,Cleveland,Rural,223
+Redcar and Cleveland,Cleveland,Rural,224
+Redcar and Cleveland,Cleveland,Urban,225
+Middlesbrough,Cleveland,Rural,226
+Middlesbrough,Cleveland,Urban,227
+Stockton-on-Tees,Cleveland,Urban,228
+Stockton-on-Tees,Cleveland,Rural,229
+Birmingham,West Midlands,Urban,230
+Birmingham,West Midlands,Rural,231
+Wolverhampton,West Midlands,Urban,232
+Wolverhampton,West Midlands,Rural,233
+Walsall,West Midlands,Rural,234
+Walsall,West Midlands,Urban,235
+Dudley,West Midlands,Urban,236
+Dudley,West Midlands,Rural,237
+Sandwell,West Midlands,Urban,238
+Sandwell,West Midlands,Rural,239
+Solihull,West Midlands,Urban,240
+Solihull,West Midlands,Rural,241
+Coventry,West Midlands,Urban,242
+Coventry,West Midlands,Rural,243
+Lichfield,Staffordshire,Urban,244
+Lichfield,Staffordshire,Rural,245
+Stafford,Staffordshire,Urban,246
+Stoke-on-Trent,Staffordshire,Urban,247
+East Staffordshire,Staffordshire,Rural,248
+East Staffordshire,Staffordshire,Urban,249
+Newcastle-under-Lyme,Staffordshire,Rural,250
+Cannock Chase,Staffordshire,Rural,251
+South Staffordshire,Staffordshire,Urban,252
+Tamworth,Staffordshire,Urban,253
+Cannock Chase,Staffordshire,Urban,254
+South Staffordshire,Staffordshire,Rural,255
+Stafford,Staffordshire,Rural,256
+Newcastle-under-Lyme,Staffordshire,Urban,257
+Staffordshire Moorlands,Staffordshire,Rural,258
+Stoke-on-Trent,Staffordshire,Rural,259
+Staffordshire Moorlands,Staffordshire,Urban,260
+Tamworth,Staffordshire,Rural,261
+Wychavon,West Mercia,Rural,262
+Malvern Hills,West Mercia,Rural,263
+Malvern Hills,West Mercia,Urban,264
+Wychavon,West Mercia,Urban,265
+Worcester,West Mercia,Urban,266
+Worcester,West Mercia,Rural,267
+Wyre Forest,West Mercia,Rural,268
+"Herefordshire, County of",West Mercia,Rural,269
+Shropshire,West Mercia,Rural,270
+Redditch,West Mercia,Rural,271
+Bromsgrove,West Mercia,Rural,272
+Redditch,West Mercia,Urban,273
+Wyre Forest,West Mercia,Urban,274
+Bromsgrove,West Mercia,Urban,275
+"Herefordshire, County of",West Mercia,Urban,276
+South Shropshire,West Mercia,Rural,277
+Shropshire,West Mercia,Urban,278
+North Shropshire,West Mercia,Rural,279
+Shrewsbury and Atcham,West Mercia,Rural,280
+Oswestry,West Mercia,Urban,281
+Shrewsbury and Atcham,West Mercia,Urban,282
+Oswestry,West Mercia,Rural,283
+North Shropshire,West Mercia,Urban,284
+Telford and Wrekin,West Mercia,Rural,285
+Telford and Wrekin,West Mercia,Urban,286
+Bridgnorth,West Mercia,Rural,287
+Bridgnorth,West Mercia,Urban,288
+Stratford-upon-Avon,Warwickshire,Rural,289
+Warwick,Warwickshire,Rural,290
+Warwick,Warwickshire,Urban,291
+Stratford-upon-Avon,Warwickshire,Urban,292
+North Warwickshire,Warwickshire,Rural,293
+Rugby,Warwickshire,Urban,294
+Rugby,Warwickshire,Rural,295
+Nuneaton and Bedworth,Warwickshire,Rural,296
+Nuneaton and Bedworth,Warwickshire,Urban,297
+North Warwickshire,Warwickshire,Urban,298
+Amber Valley,Derbyshire,Rural,299
+Erewash,Derbyshire,Urban,300
+Bolsover,Derbyshire,Rural,301
+Amber Valley,Derbyshire,Urban,302
+Erewash,Derbyshire,Rural,303
+Bolsover,Derbyshire,Urban,304
+Derbyshire Dales,Derbyshire,Rural,305
+High Peak,Derbyshire,Rural,306
+High Peak,Derbyshire,Urban,307
+Derbyshire Dales,Derbyshire,Urban,308
+Chesterfield,Derbyshire,Urban,309
+Chesterfield,Derbyshire,Rural,310
+North East Derbyshire,Derbyshire,Rural,311
+North East Derbyshire,Derbyshire,Urban,312
+Derby,Derbyshire,Urban,313
+South Derbyshire,Derbyshire,Rural,314
+South Derbyshire,Derbyshire,Urban,315
+Derby,Derbyshire,Rural,316
+Ashfield,Nottinghamshire,Urban,317
+Mansfield,Nottinghamshire,Urban,318
+Ashfield,Nottinghamshire,Rural,319
+Mansfield,Nottinghamshire,Rural,320
+Newark and Sherwood,Nottinghamshire,Urban,321
+Nottingham,Nottinghamshire,Rural,322
+Gedling,Nottinghamshire,Urban,323
+Newark and Sherwood,Nottinghamshire,Rural,324
+Bassetlaw,Nottinghamshire,Urban,325
+Bassetlaw,Nottinghamshire,Rural,326
+Nottingham,Nottinghamshire,Urban,327
+Broxtowe,Nottinghamshire,Urban,328
+Rushcliffe,Nottinghamshire,Rural,329
+Broxtowe,Nottinghamshire,Rural,330
+Gedling,Nottinghamshire,Rural,331
+Rushcliffe,Nottinghamshire,Urban,332
+South Kesteven,Lincolnshire,Urban,333
+South Holland,Lincolnshire,Urban,334
+South Holland,Lincolnshire,Rural,335
+South Kesteven,Lincolnshire,Rural,336
+North Kesteven,Lincolnshire,Rural,337
+Lincoln,Lincolnshire,Rural,338
+East Lindsey,Lincolnshire,Rural,339
+Boston,Lincolnshire,Urban,340
+East Lindsey,Lincolnshire,Urban,341
+Boston,Lincolnshire,Rural,342
+Lincoln,Lincolnshire,Urban,343
+West Lindsey,Lincolnshire,Rural,344
+North Kesteven,Lincolnshire,Urban,345
+West Lindsey,Lincolnshire,Urban,346
+Leicester,Leicestershire,Urban,347
+Melton,Leicestershire,Urban,348
+Charnwood,Leicestershire,Urban,349
+Blaby,Leicestershire,Urban,350
+Charnwood,Leicestershire,Rural,351
+Harborough,Leicestershire,Rural,352
+Rutland,Leicestershire,Rural,353
+Hinckley and Bosworth,Leicestershire,Urban,354
+North West Leicestershire,Leicestershire,Urban,355
+North West Leicestershire,Leicestershire,Rural,356
+Oadby and Wigston,Leicestershire,Urban,357
+Leicester,Leicestershire,Rural,358
+Hinckley and Bosworth,Leicestershire,Rural,359
+Harborough,Leicestershire,Urban,360
+Blaby,Leicestershire,Rural,361
+Melton,Leicestershire,Rural,362
+Oadby and Wigston,Leicestershire,Rural,363
+Corby,Northamptonshire,Urban,364
+Corby,Northamptonshire,Rural,365
+Wellingborough,Northamptonshire,Urban,366
+Daventry,Northamptonshire,Rural,367
+Kettering,Northamptonshire,Rural,368
+East Northamptonshire,Northamptonshire,Urban,369
+East Northamptonshire,Northamptonshire,Rural,370
+Wellingborough,Northamptonshire,Rural,371
+Northampton,Northamptonshire,Rural,372
+Kettering,Northamptonshire,Urban,373
+Northampton,Northamptonshire,Urban,374
+South Northamptonshire,Northamptonshire,Rural,375
+Daventry,Northamptonshire,Urban,376
+South Northamptonshire,Northamptonshire,Urban,377
+South Cambridgeshire,Cambridgeshire,Rural,378
+Cambridge,Cambridgeshire,Urban,379
+Peterborough,Cambridgeshire,Rural,380
+East Cambridgeshire,Cambridgeshire,Rural,381
+Peterborough,Cambridgeshire,Urban,382
+Huntingdonshire,Cambridgeshire,Urban,383
+Fenland,Cambridgeshire,Rural,384
+Huntingdonshire,Cambridgeshire,Rural,385
+Fenland,Cambridgeshire,Urban,386
+South Cambridgeshire,Cambridgeshire,Urban,387
+Cambridge,Cambridgeshire,Rural,388
+East Cambridgeshire,Cambridgeshire,Urban,389
+Great Yarmouth,Norfolk,Rural,390
+Norwich,Norfolk,Urban,391
+Breckland,Norfolk,Urban,392
+Great Yarmouth,Norfolk,Urban,393
+Broadland,Norfolk,Rural,394
+Broadland,Norfolk,Urban,395
+King's Lynn and West Norfolk,Norfolk,Urban,396
+Breckland,Norfolk,Rural,397
+King's Lynn and West Norfolk,Norfolk,Rural,398
+South Norfolk,Norfolk,Urban,399
+South Norfolk,Norfolk,Rural,400
+North Norfolk,Norfolk,Rural,401
+North Norfolk,Norfolk,Urban,402
+Norwich,Norfolk,Rural,403
+Mid Suffolk,Suffolk,Rural,404
+Suffolk Coastal,Suffolk,Rural,405
+Forest Heath,Suffolk,Urban,406
+Forest Heath,Suffolk,Rural,407
+St. Edmundsbury,Suffolk,Rural,408
+St. Edmundsbury,Suffolk,Urban,409
+Babergh,Suffolk,Rural,410
+Babergh,Suffolk,Urban,411
+Mid Suffolk,Suffolk,Urban,412
+Suffolk Coastal,Suffolk,Urban,413
+Ipswich,Suffolk,Rural,414
+Ipswich,Suffolk,Urban,415
+Waveney,Suffolk,Urban,416
+Waveney,Suffolk,Rural,417
+Bedford,Bedfordshire,Urban,418
+Mid Bedfordshire,Bedfordshire,Rural,419
+Central Bedfordshire,Bedfordshire,Rural,420
+Bedford,Bedfordshire,Rural,421
+South Bedfordshire,Bedfordshire,Rural,422
+Mid Bedfordshire,Bedfordshire,Urban,423
+Central Bedfordshire,Bedfordshire,Urban,424
+Luton,Bedfordshire,Urban,425
+Luton,Bedfordshire,Rural,426
+South Bedfordshire,Bedfordshire,Urban,427
+East Hertfordshire,Hertfordshire,Rural,428
+East Hertfordshire,Hertfordshire,Urban,429
+Broxbourne,Hertfordshire,Urban,430
+Welwyn Hatfield,Hertfordshire,Rural,431
+Welwyn Hatfield,Hertfordshire,Urban,432
+North Hertfordshire,Hertfordshire,Rural,433
+Watford,Hertfordshire,Rural,434
+Three Rivers,Hertfordshire,Urban,435
+Watford,Hertfordshire,Urban,436
+Three Rivers,Hertfordshire,Rural,437
+Dacorum,Hertfordshire,Rural,438
+Dacorum,Hertfordshire,Urban,439
+Hertsmere,Hertfordshire,Rural,440
+Hertsmere,Hertfordshire,Urban,441
+St. Albans,Hertfordshire,Rural,442
+St. Albans,Hertfordshire,Urban,443
+Stevege,Hertfordshire,Urban,444
+Stevenage,Hertfordshire,Urban,445
+Stevenage,Hertfordshire,Rural,446
+Stevege,Hertfordshire,Rural,447
+North Hertfordshire,Hertfordshire,Urban,448
+Broxbourne,Hertfordshire,Rural,449
+Braintree,Essex,Rural,450
+Chelmsford,Essex,Rural,451
+Epping Forest,Essex,Rural,452
+Maldon,Essex,Rural,453
+Tendring,Essex,Rural,454
+Basildon,Essex,Urban,455
+Brentwood,Essex,Rural,456
+Southend-on-Sea,Essex,Urban,457
+Colchester,Essex,Urban,458
+Brentwood,Essex,Urban,459
+Colchester,Essex,Rural,460
+Uttlesford,Essex,Urban,461
+Tendring,Essex,Urban,462
+Harlow,Essex,Urban,463
+Thurrock,Essex,Rural,464
+Uttlesford,Essex,Rural,465
+Castle Point,Essex,Urban,466
+Thurrock,Essex,Urban,467
+Harlow,Essex,Rural,468
+Rochford,Essex,Rural,469
+Epping Forest,Essex,Urban,470
+Chelmsford,Essex,Urban,471
+Maldon,Essex,Urban,472
+Braintree,Essex,Urban,473
+Rochford,Essex,Urban,474
+Castle Point,Essex,Rural,475
+Basildon,Essex,Rural,476
+Southend-on-Sea,Essex,Rural,477
+Aylesbury Vale,Thames Valley,Urban,478
+Wycombe,Thames Valley,Urban,479
+South Bucks,Thames Valley,Rural,480
+South Bucks,Thames Valley,Urban,481
+Aylesbury Vale,Thames Valley,Rural,482
+Wycombe,Thames Valley,Rural,483
+Chiltern,Thames Valley,Rural,484
+Milton Keynes,Thames Valley,Rural,485
+Chiltern,Thames Valley,Urban,486
+South Oxfordshire,Thames Valley,Rural,487
+Slough,Thames Valley,Urban,488
+Slough,Thames Valley,Rural,489
+Cherwell,Thames Valley,Rural,490
+South Oxfordshire,Thames Valley,Urban,491
+Oxford,Thames Valley,Urban,492
+Vale of White Horse,Thames Valley,Urban,493
+Vale of White Horse,Thames Valley,Rural,494
+West Oxfordshire,Thames Valley,Urban,495
+West Oxfordshire,Thames Valley,Rural,496
+Cherwell,Thames Valley,Urban,497
+Oxford,Thames Valley,Rural,498
+West Berkshire,Thames Valley,Rural,499
+Windsor and Maidenhead,Thames Valley,Urban,500
+Bracknell Forest,Thames Valley,Rural,501
+Windsor and Maidenhead,Thames Valley,Rural,502
+Bracknell Forest,Thames Valley,Urban,503
+Reading,Thames Valley,Urban,504
+Wokingham,Thames Valley,Rural,505
+Wokingham,Thames Valley,Urban,506
+West Berkshire,Thames Valley,Urban,507
+Milton Keynes,Thames Valley,Urban,508
+Reading,Thames Valley,Rural,509
+Rushmoor,Hampshire,Urban,510
+Basingstoke and Deane,Hampshire,Urban,511
+Isle of Wight,Hampshire,Urban,512
+Hart,Hampshire,Rural,513
+Isle of Wight,Hampshire,Rural,514
+Portsmouth,Hampshire,Rural,515
+Fareham,Hampshire,Urban,516
+Southampton,Hampshire,Urban,517
+Basingstoke and Deane,Hampshire,Rural,518
+East Hampshire,Hampshire,Rural,519
+Winchester,Hampshire,Rural,520
+Fareham,Hampshire,Rural,521
+Winchester,Hampshire,Urban,522
+Gosport,Hampshire,Urban,523
+Portsmouth,Hampshire,Urban,524
+New Forest,Hampshire,Rural,525
+New Forest,Hampshire,Urban,526
+Eastleigh,Hampshire,Urban,527
+Test Valley,Hampshire,Urban,528
+Eastleigh,Hampshire,Rural,529
+Test Valley,Hampshire,Rural,530
+Gosport,Hampshire,Rural,531
+Havant,Hampshire,Rural,532
+Havant,Hampshire,Urban,533
+East Hampshire,Hampshire,Urban,534
+Southampton,Hampshire,Rural,535
+Hart,Hampshire,Urban,536
+Rushmoor,Hampshire,Rural,537
+Elmbridge,Surrey,Urban,538
+Elmbridge,Surrey,Rural,539
+Mole Valley,Surrey,Rural,540
+Runnymede,Surrey,Urban,541
+Epsom and Ewell,Surrey,Urban,542
+Guildford,Surrey,Rural,543
+Epsom and Ewell,Surrey,Rural,544
+Spelthorne,Surrey,Rural,545
+Spelthorne,Surrey,Urban,546
+Reigate and Banstead,Surrey,Rural,547
+Reigate and Banstead,Surrey,Urban,548
+Guildford,Surrey,Urban,549
+Waverley,Surrey,Rural,550
+Surrey Heath,Surrey,Rural,551
+Mole Valley,Surrey,Urban,552
+Woking,Surrey,Rural,553
+Waverley,Surrey,Urban,554
+Surrey Heath,Surrey,Urban,555
+Woking,Surrey,Urban,556
+Tandridge,Surrey,Rural,557
+Tandridge,Surrey,Urban,558
+Runnymede,Surrey,Rural,559
+Medway,Kent,Urban,560
+Medway,Kent,Rural,561
+Dartford,Kent,Rural,562
+Gravesham,Kent,Urban,563
+Tonbridge and Malling,Kent,Urban,564
+Canterbury,Kent,Rural,565
+Tonbridge and Malling,Kent,Rural,566
+Gravesham,Kent,Rural,567
+Thanet,Kent,Urban,568
+Swale,Kent,Urban,569
+Maidstone,Kent,Urban,570
+Tunbridge Wells,Kent,Rural,571
+Sevenoaks,Kent,Rural,572
+Dartford,Kent,Urban,573
+Shepway,Kent,Urban,574
+Ashford,Kent,Rural,575
+Swale,Kent,Rural,576
+Maidstone,Kent,Rural,577
+Sevenoaks,Kent,Urban,578
+Dover,Kent,Urban,579
+Shepway,Kent,Rural,580
+Ashford,Kent,Urban,581
+Canterbury,Kent,Urban,582
+Dover,Kent,Rural,583
+Thanet,Kent,Rural,584
+Tunbridge Wells,Kent,Urban,585
+Brighton and Hove,Sussex,Urban,586
+Worthing,Sussex,Urban,587
+Hastings,Sussex,Urban,588
+Horsham,Sussex,Urban,589
+Brighton and Hove,Sussex,Rural,590
+Wealden,Sussex,Rural,591
+Lewes,Sussex,Rural,592
+Mid Sussex,Sussex,Rural,593
+Horsham,Sussex,Rural,594
+Mid Sussex,Sussex,Urban,595
+Lewes,Sussex,Urban,596
+Eastbourne,Sussex,Rural,597
+Eastbourne,Sussex,Urban,598
+Crawley,Sussex,Rural,599
+Rother,Sussex,Rural,600
+Crawley,Sussex,Urban,601
+Arun,Sussex,Rural,602
+Chichester,Sussex,Rural,603
+Arun,Sussex,Urban,604
+Rother,Sussex,Urban,605
+Adur,Sussex,Rural,606
+Adur,Sussex,Urban,607
+Wealden,Sussex,Urban,608
+Chichester,Sussex,Urban,609
+Worthing,Sussex,Rural,610
+Hastings,Sussex,Rural,611
+Cornwall,Devon and Cornwall,Rural,612
+Cornwall,Devon and Cornwall,Urban,613
+Kerrier,Devon and Cornwall,Urban,614
+Kerrier,Devon and Cornwall,Rural,615
+Penwith,Devon and Cornwall,Rural,616
+Penwith,Devon and Cornwall,Urban,617
+North Cornwall,Devon and Cornwall,Rural,618
+North Cornwall,Devon and Cornwall,Urban,619
+Caradon,Devon and Cornwall,Rural,620
+Plymouth,Devon and Cornwall,Urban,621
+Caradon,Devon and Cornwall,Urban,622
+Torbay,Devon and Cornwall,Urban,623
+North Devon,Devon and Cornwall,Urban,624
+North Devon,Devon and Cornwall,Rural,625
+Torridge,Devon and Cornwall,Urban,626
+Torridge,Devon and Cornwall,Rural,627
+Exeter,Devon and Cornwall,Urban,628
+Exeter,Devon and Cornwall,Rural,629
+Plymouth,Devon and Cornwall,Rural,630
+South Hams,Devon and Cornwall,Rural,631
+South Hams,Devon and Cornwall,Urban,632
+West Devon,Devon and Cornwall,Rural,633
+Torbay,Devon and Cornwall,Rural,634
+Restormel,Devon and Cornwall,Rural,635
+Restormel,Devon and Cornwall,Urban,636
+Carrick,Devon and Cornwall,Rural,637
+Carrick,Devon and Cornwall,Urban,638
+Teignbridge,Devon and Cornwall,Rural,639
+Teignbridge,Devon and Cornwall,Urban,640
+West Devon,Devon and Cornwall,Urban,641
+East Devon,Devon and Cornwall,Rural,642
+Mid Devon,Devon and Cornwall,Rural,643
+East Devon,Devon and Cornwall,Urban,644
+Mid Devon,Devon and Cornwall,Urban,645
+Mendip,Avon and Somerset,Rural,646
+South Gloucestershire,Avon and Somerset,Rural,647
+South Gloucestershire,Avon and Somerset,Urban,648
+North Somerset,Avon and Somerset,Urban,649
+Sedgemoor,Avon and Somerset,Rural,650
+Taunton Deane,Avon and Somerset,Rural,651
+"Bristol, City of",Avon and Somerset,Urban,652
+South Somerset,Avon and Somerset,Rural,653
+South Somerset,Avon and Somerset,Urban,654
+West Somerset,Avon and Somerset,Rural,655
+Bath and North East Somerset,Avon and Somerset,Rural,656
+Sedgemoor,Avon and Somerset,Urban,657
+North Somerset,Avon and Somerset,Rural,658
+Bath and North East Somerset,Avon and Somerset,Urban,659
+"Bristol, City of",Avon and Somerset,Rural,660
+Taunton Deane,Avon and Somerset,Urban,661
+Mendip,Avon and Somerset,Urban,662
+West Somerset,Avon and Somerset,Urban,663
+Cotswold,Gloucestershire,Rural,664
+Gloucester,Gloucestershire,Rural,665
+Stroud,Gloucestershire,Rural,666
+Tewkesbury,Gloucestershire,Rural,667
+Cheltenham,Gloucestershire,Rural,668
+Cheltenham,Gloucestershire,Urban,669
+Stroud,Gloucestershire,Urban,670
+Gloucester,Gloucestershire,Urban,671
+Forest of Dean,Gloucestershire,Rural,672
+Tewkesbury,Gloucestershire,Urban,673
+Cotswold,Gloucestershire,Urban,674
+Forest of Dean,Gloucestershire,Urban,675
+Swindon,Wiltshire,Urban,676
+Swindon,Wiltshire,Rural,677
+Wiltshire,Wiltshire,Rural,678
+West Wiltshire,Wiltshire,Rural,679
+Salisbury,Wiltshire,Rural,680
+Kennet,Wiltshire,Rural,681
+West Wiltshire,Wiltshire,Urban,682
+Wiltshire,Wiltshire,Urban,683
+North Wiltshire,Wiltshire,Rural,684
+North Wiltshire,Wiltshire,Urban,685
+Salisbury,Wiltshire,Urban,686
+Kennet,Wiltshire,Urban,687
+Bournemouth,Dorset,Urban,688
+West Dorset,Dorset,Rural,689
+Poole,Dorset,Urban,690
+Poole,Dorset,Rural,691
+East Dorset,Dorset,Rural,692
+Christchurch,Dorset,Rural,693
+Bournemouth,Dorset,Rural,694
+Purbeck,Dorset,Rural,695
+North Dorset,Dorset,Rural,696
+Purbeck,Dorset,Urban,697
+Weymouth and Portland,Dorset,Rural,698
+Weymouth and Portland,Dorset,Urban,699
+Christchurch,Dorset,Urban,700
+East Dorset,Dorset,Urban,701
+West Dorset,Dorset,Urban,702
+Flintshire,North Wales,Urban,703
+Flintshire,North Wales,Rural,704
+Denbighshire,North Wales,Urban,705
+Wrexham,North Wales,Urban,706
+Conwy,North Wales,Urban,707
+Wrexham,North Wales,Rural,708
+Gwynedd,North Wales,Rural,709
+Denbighshire,North Wales,Rural,710
+Isle of Anglesey,North Wales,Rural,711
+Conwy,North Wales,Rural,712
+Gwynedd,North Wales,Urban,713
+Isle of Anglesey,North Wales,Urban,714
+Caerphilly,Gwent,Urban,715
+Torfaen,Gwent,Urban,716
+Newport,Gwent,Urban,717
+Caerphilly,Gwent,Rural,718
+Blaeu Gwent,Gwent,Rural,719
+Blaenau Gwent,Gwent,Urban,720
+Blaeu Gwent,Gwent,Urban,721
+Newport,Gwent,Rural,722
+Monmouthshire,Gwent,Urban,723
+Monmouthshire,Gwent,Rural,724
+Torfaen,Gwent,Rural,725
+Blaenau Gwent,Gwent,Rural,726
+"Rhondda, Cynon, Taff",South Wales,Rural,727
+Merthyr Tydfil,South Wales,Rural,728
+Cardiff,South Wales,Rural,729
+Cardiff,South Wales,Urban,730
+The Vale of Glamorgan,South Wales,Rural,731
+Bridgend,South Wales,Urban,732
+Bridgend,South Wales,Rural,733
+"Rhondda, Cynon, Taff",South Wales,Urban,734
+Neath Port Talbot,South Wales,Urban,735
+The Vale of Glamorgan,South Wales,Urban,736
+Swansea,South Wales,Urban,737
+Swansea,South Wales,Rural,738
+Neath Port Talbot,South Wales,Rural,739
+Merthyr Tydfil,South Wales,Urban,740
+Carmarthenshire,Dyfed-Powys,Rural,741
+Carmarthenshire,Dyfed-Powys,Urban,742
+Ceredigion,Dyfed-Powys,Rural,743
+Ceredigion,Dyfed-Powys,Urban,744
+Pembrokeshire,Dyfed-Powys,Rural,745
+Pembrokeshire,Dyfed-Powys,Urban,746
+Powys,Dyfed-Powys,Rural,747
+Powys,Dyfed-Powys,Urban,748
+Highland,Northern,Rural,749
+Western Isles,Northern,Rural,750
+Orkney Islands,Northern,Rural,751
+Shetland Islands,Northern,Rural,752
+Highland,Northern,Urban,753
+Moray,Grampian,Rural,754
+Aberdeenshire,Grampian,Rural,755
+Aberdeen City,Grampian,Rural,756
+Aberdeen City,Grampian,Urban,757
+Aberdeenshire,Grampian,Urban,758
+Moray,Grampian,Urban,759
+Angus,Tayside,Rural,760
+Angus,Tayside,Urban,761
+Perth and Kinross,Tayside,Rural,762
+Dundee City,Tayside,Urban,763
+Dundee City,Tayside,Rural,764
+Perth and Kinross,Tayside,Urban,765
+Fife,Fife,Urban,766
+Fife,Fife,Rural,767
+"Edinburgh, City of",Lothian and Borders,Rural,768
+"Edinburgh, City of",Lothian and Borders,Urban,769
+East Lothian,Lothian and Borders,Rural,770
+Scottish Borders,Lothian and Borders,Rural,771
+West Lothian,Lothian and Borders,Urban,772
+West Lothian,Lothian and Borders,Rural,773
+Midlothian,Lothian and Borders,Rural,774
+Scottish Borders,Lothian and Borders,Urban,775
+Midlothian,Lothian and Borders,Urban,776
+East Lothian,Lothian and Borders,Urban,777
+Falkirk,Central,Urban,778
+Stirling,Central,Urban,779
+Falkirk,Central,Rural,780
+Stirling,Central,Rural,781
+Clackmannshire,Central,Rural,782
+Clackmannanshire,Central,Urban,783
+Clackmannshire,Central,Urban,784
+Clackmannanshire,Central,Rural,785
+Glasgow City,Strathclyde,Urban,786
+Glasgow City,Strathclyde,Rural,787
+East Dunbartonshire,Strathclyde,Urban,788
+East Dunbartonshire,Strathclyde,Rural,789
+East Renfrewshire,Strathclyde,Urban,790
+East Renfrewshire,Strathclyde,Rural,791
+Renfrewshire,Strathclyde,Urban,792
+Renfrewshire,Strathclyde,Rural,793
+Inverclyde,Strathclyde,Rural,794
+Inverclyde,Strathclyde,Urban,795
+Argyll and Bute,Strathclyde,Rural,796
+West Dunbartonshire,Strathclyde,Urban,797
+West Dunbartonshire,Strathclyde,Rural,798
+Argyll and Bute,Strathclyde,Urban,799
+North Lanarkshire,Strathclyde,Urban,800
+North Lanarkshire,Strathclyde,Rural,801
+North Larkshire,Strathclyde,Urban,802
+North Larkshire,Strathclyde,Rural,803
+South Lanarkshire,Strathclyde,Urban,804
+South Larkshire,Strathclyde,Urban,805
+South Larkshire,Strathclyde,Rural,806
+South Lanarkshire,Strathclyde,Rural,807
+North Ayrshire,Strathclyde,Rural,808
+North Ayrshire,Strathclyde,Urban,809
+East Ayrshire,Strathclyde,Urban,810
+East Ayrshire,Strathclyde,Rural,811
+South Ayrshire,Strathclyde,Rural,812
+South Ayrshire,Strathclyde,Urban,813
+Dumfries and Galloway,Dumfries and Galloway,Rural,814
+Dumfries and Galloway,Dumfries and Galloway,Urban,815

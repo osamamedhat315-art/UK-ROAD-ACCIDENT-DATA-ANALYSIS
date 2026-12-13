@@ -1,0 +1,4 @@
+Accident_Severity,SeverityKey
+Fatal,1
+Serious,2
+Slight,3
